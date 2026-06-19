@@ -1,16 +1,25 @@
-## Hi there 👋
+# Ivan Labrie
 
-<!--
-**ivanlabrie01/ivanlabrie01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Trend-following trader. Time at Mode (Tim West's framework) across crypto, stocks, macro, FX, and commodities. Trading full-time since 2015, with a public, timestamped track record of real-time tops and bottoms.
 
-Here are some ideas to get you started:
+### Start here
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Site and services → https://ivanlabrie.netlify.app
+
+### Free analysis
+
+Three posts a week, no paywall: Monday Brief, Receipt Thursday, Week in Review.
+
+→ https://ivanlabrie.substack.com
+
+### Free tools
+
+Open indicators and chart tools, free to use. More published here over time; the full set lives on my TradingView.
+
+→ https://www.tradingview.com/u/IvanLabrie
+
+### Track record
+
+Public and timestamped since 2015. The pinned post on X has the full archive.
+
+→ https://x.com/ivan_labrie
