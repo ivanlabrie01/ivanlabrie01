@@ -1,6 +1,6 @@
 # Ivan Labrie
 
-Trend-following trader. Time at Mode (Tim West's framework) across crypto, stocks, macro, FX, and commodities. Trading full-time since 2015, with a public, timestamped track record of real-time tops and bottoms.
+Multi-asset trader and systems builder. Time at Mode (Tim West's framework), systematic signals, and an options-income book across crypto, stocks, macro, FX and commodities. Calling cycle tops and bottoms in real time since 2015, with a public, timestamped track record.
 
 ### Start here
 
